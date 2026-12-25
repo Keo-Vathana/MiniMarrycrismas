@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="theme-color"
+      content="#071b19"
+    />
+    <meta
+      name="description"
+      content="A little Christmas surprise made just for you."
+    />
+    <title>A Christmas Surprise</title>
+    <link rel="stylesheet" href="stytle.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="snow" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Christmas surprise home">
+        <span class="brand-icon" aria-hidden="true">✦</span>
+        <span>A little surprise</span>
+      </a>
+      <button class="music-toggle" type="button" aria-pressed="false">
+        <span class="music-icon" aria-hidden="true">♫</span>
+        <span class="music-label">Play Jingle Bells</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="page active" id="home" aria-labelledby="home-title">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> A little Christmas magic</p>
+            <h1 id="home-title">Happy Merry<br /><span>Christmas</span></h1>
+            <p class="hero-date">25 <span>·</span> 12 <span>·</span> 2026</p>
+            <p class="hero-message">
+              A little note, a little music, and a whole lot of love—just for you.
+            </p>
+            <button class="primary-button" type="button" data-go="question">
+              Open your surprise <span aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <div class="tree-scene" role="img" aria-label="A glowing Christmas tree with presents">
+            <div class="tree-glow"></div>
+            <div class="star" aria-hidden="true">✦</div>
+            <div class="tree tree-back" aria-hidden="true"></div>
+            <div class="tree tree-front" aria-hidden="true"></div>
+            <span class="ornament ornament-one" aria-hidden="true"></span>
+            <span class="ornament ornament-two" aria-hidden="true"></span>
+            <span class="ornament ornament-three" aria-hidden="true"></span>
+            <span class="ornament ornament-four" aria-hidden="true"></span>
+            <span class="ornament ornament-five" aria-hidden="true"></span>
+            <span class="ornament ornament-six" aria-hidden="true"></span>
+            <span class="tree-light light-one" aria-hidden="true"></span>
+            <span class="tree-light light-two" aria-hidden="true"></span>
+            <span class="tree-light light-three" aria-hidden="true"></span>
+            <span class="tree-light light-four" aria-hidden="true"></span>
+            <span class="tree-light light-five" aria-hidden="true"></span>
+            <span class="tree-light light-six" aria-hidden="true"></span>
+            <div class="tree-trunk" aria-hidden="true"></div>
+            <div class="gift gift-one" aria-hidden="true"><i></i></div>
+            <div class="gift gift-two" aria-hidden="true"><i></i></div>
+            <div class="gift gift-three" aria-hidden="true"><i></i></div>
+            <div class="ground" aria-hidden="true"></div>
+          </div>
+        </div>
+        <p class="scroll-hint"><span></span> Made with love, for you</p>
+      </section>
+
+      <section class="page question-page" id="question" aria-labelledby="question-title" hidden>
+        <div class="letter-card question-card">
+          <div class="card-sparkle" aria-hidden="true">✦</div>
+          <p class="eyebrow"><span></span> One tiny question</p>
+          <div class="heart-icon" aria-hidden="true">♥</div>
+          <h2 id="question-title">Do you miss me,<br /><span>baby?</span></h2>
+          <p class="question-hint">Choose wisely… I made you a little something.</p>
+          <div class="answer-buttons">
+            <button class="primary-button answer-yes" type="button">Yes, I do <span aria-hidden="true">♥</span></button>
+            <button class="secondary-button answer-no" type="button">No</button>
+          </div>
+          <p class="answer-message" aria-live="polite"></p>
+          <button class="primary-button continue-button" type="button" data-go="note" hidden>
+            Read your note <span aria-hidden="true">→</span>
+          </button>
+          <button class="home-link" type="button" data-go="home">← Back to the tree</button>
+        </div>
+      </section>
+
+      <section class="page note-page" id="note" aria-labelledby="note-title" hidden>
+        <article class="letter-card note-card">
+          <div class="note-decoration" aria-hidden="true">❄</div>
+          <p class="eyebrow"><span></span> A note from my heart</p>
+          <h2 id="note-title">To my <span>darling</span></h2>
+          <div class="note-rule"><span>♥</span></div>
+          <p class="khmer-note" lang="km">
+            បងដឹងថាពេលខ្លះអូនពិតជាអន់ចិត្តនិងបង ប៉ុន្តែបងពិតជាសុមទោសអូនពិតមែនបើបងបានធ្វើអ្វីលើសលស់ បងពិតជាស្រឡាញ់អូន បងអគុណនូវរយះពេលមួយឆ្នាំនេះដែលអូនតែងតែនៅក្បែរបងលើកទិកចិត្តបង បងសន្យាថានិងឲ្យកាដូដ៏ធំមួយនៅប៉ុន្មានឆ្នាំខាងមុខទៀតណាអូនសម្លាញ់
+          </p>
+          <p class="note-signoff">With all my love <span aria-hidden="true">♥</span></p>
+          <a
+            class="secondary-button song-link"
+            href="https://open.spotify.com/search/Beautiful%20in%20White%20Shane%20Filan"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span aria-hidden="true">♫</span> Listen to “Beautiful in White”
+          </a>
+          <button class="secondary-button replay-button" type="button" data-go="home">
+            <span aria-hidden="true">↻</span> Start again
+          </button>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">A little Christmas magic <span>✦</span> 2026</footer>
+  </body>
+</html>
